@@ -1,0 +1,44 @@
+.button-hover{
+  padding: 10px 20px;
+  border: none;
+  font-size: 18px;
+  background-color: black;
+  color: #fff ;
+  transition: .3s ease;
+}
+.button-hover:hover{
+  background-color: chocolate;
+  color:black ;
+}
+.input-focus:focus{
+  background-color: aqua;
+}
+.anchor:active{
+  background-color: red;
+  color: #fff;
+}
+
+.anchor-visit:visited{
+ color: green;
+}
+.pakistan:first-child{
+background-color: yellow;
+}
+.container-last-child p:last-child{
+  background-color: blue;
+  color: #fff;
+  font-size: 20px;
+}
+.aeroplane::after{
+  content: "✈️";
+}
+.car::after{
+  content: "🚗";
+}
+.first::first-letter{
+font-size: 30px;
+color: green;
+}
+.first-div p::first-line{
+  background-color: cadetblue;
+}
